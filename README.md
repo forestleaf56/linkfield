@@ -5,7 +5,7 @@ An original first-person spatial puzzle game in a single HTML file. Open linked 
 **Play:** open `index.html` in a modern browser (WebGL 2). The 3D engine and fonts load from CDNs on first run.
 
 ## Features
-- 16 hand-built campaign chambers: cubes, buttons, scrub fields, gratings, plasma pellets, hard-light bridges, launch plates, moving platforms and coolant pits
+- 26 hand-built campaign chambers in two acts: cubes, buttons, scrub fields, gratings, plasma pellets, hard-light bridges, launch plates, moving platforms, coolant pits, and floor-to-ceiling gateway drops in Act II (Extended Calibration)
 - Endless Calibration: procedurally generated chambers from 9 puzzle blueprints, getting harder with depth
 - Daily Calibration: a date-seeded run, the same for everyone that day
 - Bronze, silver and gold medals per chamber (par time and gateway count), 20 achievements, and a hint that reveals usable panels
