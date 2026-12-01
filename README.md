@@ -9,6 +9,7 @@ An original first-person spatial puzzle game in a single HTML file. Open linked 
 - Endless Calibration: procedurally generated chambers from 9 puzzle blueprints, getting harder with depth
 - Daily Calibration: a date-seeded run, the same for everyone that day
 - Bronze, silver and gold medals per chamber (par time and gateway count), 20 achievements, and a hint that reveals usable panels
+- Voiced facility announcer: every narrator line is spoken with the best English voice on the device, with subtitles synced to the speech, music ducking while it talks, and settings for announcer volume and voice choice
 - Keyboard and mouse, gamepad, and touch controls (mobile-friendly, landscape)
 - Fullscreen by default, and autosave every 30 seconds plus on pause or close
 
@@ -22,4 +23,4 @@ An original first-person spatial puzzle game in a single HTML file. Open linked 
 | Hint | H | Y | Pause menu |
 | Restart / pause | R / Esc | Hold Back / Start | Pause button |
 
-Every texture, model and sound is generated in code.
+Every texture, model and sound is generated in code. Voiceovers use the browser's built-in speech synthesis (Web Speech API), so the game stays a single offline-capable file. Available voices depend on the device and browser.
